@@ -1,0 +1,29 @@
+# Environment
+.venv/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Model & artifacts
+*.safetensors
+*.bin
+*.pt
+*.zip
+*.tar.gz
+hf_cache/
+cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+config.json
+model.safetensors
+tokenizer_config.json
+tokenizer.json
+
+# VSCode
+.vscode/

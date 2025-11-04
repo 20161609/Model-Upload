@@ -1,0 +1,17 @@
+# --- FastAPI / Uvicorn ---
+fastapi==0.115.0
+uvicorn==0.30.3
+
+# --- Hugging Face Hub & Transformers ---
+transformers==4.44.2
+huggingface-hub==0.25.2
+sentencepiece==0.2.0
+
+# --- Torch (CPU only for Cloud Run or lightweight dev) ---
+torch==2.3.0 --index-url https://download.pytorch.org/whl/cpu
+
+# --- Environment Management ---
+python-dotenv==1.0.1
+
+# --- Optional: For JSON/validation helpers ---
+pydantic==2.9.2
